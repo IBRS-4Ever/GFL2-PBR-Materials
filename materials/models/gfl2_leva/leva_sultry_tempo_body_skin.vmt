@@ -4,4 +4,9 @@
 	"$bumpmap" 		"models/gfl2_leva/leva_sultry_tempo_body_skin_n"
 	$model 1
 	"$mraotexture" 	"models/gfl2_leva/leva_sultry_tempo_body_skin_mrao"
+	
+	"$sss_controltexture"			"models/gfl2_shared/a_body_sss"
+	"$sss_thicknessexponent"	"1"
+	"$sss_curvatureexponent"	"1"
+	"$sss_PreintegrationLUT"		"dev/sss_preintegration"
 }
