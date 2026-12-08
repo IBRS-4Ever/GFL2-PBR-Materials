@@ -10,5 +10,4 @@
 	
 	$envmap				"models/gfl2_kuro/kuro_cocktail_observer_cloth01_envmap"
 	$envmaptint		"[.1 .1 .1]"
-	$envmapsphere	1
 }

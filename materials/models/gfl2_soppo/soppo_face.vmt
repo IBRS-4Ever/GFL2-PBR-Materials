@@ -4,4 +4,9 @@
 	"$bumpmap" 		"models/gfl2_shared/normal"
 	$model 1
 	"$mraotexture" 	"models/gfl2_shared/mrao"
+	
+	"$sss_controltexture"			"models/gfl2_shared/skin_sss"
+	"$sss_thicknessexponent"	"1"
+	"$sss_curvatureexponent"	"1"
+	"$sss_PreintegrationLUT"		"dev/sss_preintegration"
 }

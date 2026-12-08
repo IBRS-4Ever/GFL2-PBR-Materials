@@ -7,4 +7,9 @@
 	$nocull 0
 	$alphatest 0
 	$translucent 0
+	
+	"$sss_controltexture"			"models/gfl2_shared/skin_sss"
+	"$sss_thicknessexponent"	"1"
+	"$sss_curvatureexponent"	"1"
+	"$sss_PreintegrationLUT"		"dev/sss_preintegration"
 }
