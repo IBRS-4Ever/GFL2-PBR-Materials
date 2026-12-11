@@ -6,5 +6,5 @@
 	"$mraotexture" 	"models/gfl2_klukai/klukai_cerulean_breaker_cloth01_mrao"
 	$nocull 1
 	$alphatest 0
-	$translucent 0
+	$translucent 1
 }
