@@ -6,5 +6,5 @@
 	"$mraotexture" 	"models/gfl2_ots14/ots14_dlr_cloth03_mrao"
 	$nocull 0
 	$alphatest 0
-	$additive 1
+	$translucent 1
 }

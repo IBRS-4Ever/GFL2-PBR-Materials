@@ -1,0 +1,10 @@
+"PBR"
+{
+	"$basetexture" 	"models/gfl2_lisbeth/kar98k_d"
+	"$bumpmap" 		"models/gfl2_lisbeth/kar98k_n"
+	$model 1
+	"$mraotexture" 	"models/gfl2_lisbeth/kar98k_mrao"
+	$nocull 0
+	$alphatest 0
+	$translucent 0
+}

@@ -6,5 +6,5 @@
 	"$mraotexture" 	"models/gfl2_faelynn/faelynn_cloth03_mrao"
 	$nocull 1
 	$additive 0
-	$translucent 0
+	$translucent 1
 }

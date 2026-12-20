@@ -1,0 +1,15 @@
+"PBR"
+{
+	"$basetexture" 	"models/gfl2_lisbeth/lisbeth_face_d"
+	"$bumpmap" 		"models/gfl2_shared/normal"
+	$model 1
+	"$mraotexture" 	"models/gfl2_shared/mrao"
+	$nocull 0
+	$alphatest 0
+	$translucent 0
+	
+	"$sss_controltexture"			"models/gfl2_shared/skin_sss"
+	"$sss_thicknessexponent"	"1"
+	"$sss_curvatureexponent"	"1"
+	"$sss_PreintegrationLUT"		"dev/sss_preintegration"
+}
